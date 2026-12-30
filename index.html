@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Caniner Column — Class of 2029</title>
+<link rel="icon" href="data:,">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { background: #FFFFFF; }
+body { margin: 0; background: #FFFFFF; color: #111827; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.5; }
+main { width: 100%; max-width: 740px; margin: 0 auto; padding: 32px 20px 48px; }
+section { margin-top: 64px; }
+h2 { margin: 0 0 16px; font-size: 22px; line-height: 1.3; font-weight: 600; }
+img { max-width: 100%; }
+.banner { display: block; width: 100%; height: auto; object-fit: contain; }
+.edition { margin: 24px 0 0; color: #5F6368; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.metrics { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.metric .value { color: #143E5C; font-size: 32px; line-height: 1.2; font-weight: 600; }
+.metric .label { font-weight: 600; margin-top: 4px; }
+.detail { color: #5F6368; font-size: 13px; line-height: 1.45; }
+.days { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.day { border: 1px solid #E5E7EB; border-radius: 12px; padding: 16px; min-width: 0; }
+.day h3 { margin: 0 0 12px; font-size: 16px; line-height: 1.3; font-weight: 600; }
+.event { padding: 12px 0; border-top: 1px solid #E5E7EB; }
+.event:last-child { padding-bottom: 0; }
+.event .lead { font-size: 13px; color: #5F6368; margin-bottom: 2px; }
+.event-title { font-weight: 500; margin-bottom: 2px; overflow-wrap: anywhere; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px; }
+.officer { border: 1px solid; border-radius: 16px; padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 10px; min-width: 0; overflow-wrap: anywhere; }
+.officer h3 { margin: 0; color: inherit; font-size: 18px; font-weight: 600; line-height: 1.3; }
+.officer p { margin: 0; color: inherit; line-height: 1.5; }
+.president { background-color: #F7C6CC; border-color: #E39CA5; color: #111827; --link: #111827; }
+.vp { background-color: #88B3AE; border-color: #6B9691; color: #0F1F1D; --link: #0B2E2A; }
+.secretary { background-color: #B6DCFA; border-color: #7FB9EE; color: #111827; --link: #143E5C; }
+.treasurer { background-color: #665ED4; border-color: #4E46B8; color: #FFFFFF; --link: #F5F3FF; }
+.pill-link { display: block; text-align: center; padding: 9px 14px; border-radius: 999px; background: rgba(255,255,255,0.75); border: 1px solid rgba(20,62,92,0.18); color: #143E5C; font-weight: 600; text-decoration: none; }
+.photo-wrap { display: flex; justify-content: center; width: 100%; }
+.photo-wrap img { display: block; width: 100%; height: auto; object-fit: contain; }
+.photo-wrap img.portrait { width: 70%; }
+.birthdays { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 12px; }
+.birthday { background: #E3F2F1; color: #143E5C; border-radius: 999px; padding: 8px 24px; line-height: 1.25; border: 1px solid #85C3C0; min-width: 200px; max-width: 100%; text-align: center; }
+.birthday .name { font-weight: 600; }
+.birthday .date { font-size: 13px; }
+.spots { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+.spot { position: relative; overflow: hidden; flex: 1 1 260px; max-width: 340px; min-width: 0; background: linear-gradient(180deg, #FBE3AE 0%, #FCEBC4 100%); border-radius: 6px; padding: 64px 16px 28px; text-align: center; font-family: Georgia, "Times New Roman", serif; overflow-wrap: anywhere; }
+.beams { position: absolute; top: 0; left: 0; width: 100%; height: 150px; pointer-events: none; }
+.spot-inner { position: relative; }
+.spot-title { color: #EDA310; font-size: 40px; line-height: 0.95; font-weight: 500; }
+.spot-title.second { margin-top: 2px; }
+.who { display: inline-block; background: #EBA516; color: #FFFFFF; border-radius: 10px; padding: 6px 18px; margin: 18px 0 0; font-size: 21px; line-height: 1.2; max-width: 100%; }
+.nominated { color: #EDA310; font-size: 14px; margin-top: 8px; }
+.spot-texts { margin-top: 26px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.spot-text { background: rgba(255,251,238,0.82); color: #E6A51C; border-radius: 8px; padding: 6px 12px; font-size: 17px; line-height: 1.4; max-width: 100%; }
+.horizon { background: #E3F2F1; border: 1px solid #85C3C0; border-radius: 14px; padding: 14px 18px; display: flex; flex-direction: column; gap: 8px; }
+.horizon > div { color: #143E5C; font-weight: 600; font-size: 17px; line-height: 1.4; }
+.guidance { margin: 0 0 16px; }
+.feedback { display: block; width: 100%; text-align: center; padding: 12px 18px; border-radius: 999px; background: #E3F2F1; color: #143E5C; font-weight: 600; text-decoration: none; }
+.contact { color: var(--link); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  main { padding: 16px 16px 32px; }
+  section { margin-top: 40px; }
+  .edition { margin-top: 12px; text-align: center; }
+  .days, .two-col { grid-template-columns: minmax(0, 1fr); }
+  .spots { flex-direction: column; align-items: center; }
+  .spot { flex: none; width: 100%; }
+}
+@media (max-width: 400px) {
+  .metrics { gap: 10px; }
+  .metric .value { font-size: 28px; }
+  .metric .label, .metrics .detail { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img class="banner" src="images/caniner-header.png" width="822" height="291" alt="CANINER COLUMN teal header banner with a sparkling tooth">
+<h1 class="sr-only">Caniner Column — Class of 2029</h1>
+<p class="edition">DCG Class of 2029 · Weekly Edition · December 7 – 9, 2026</p>
+</header>
+
+<section id="glance">
+<h2>This Week at a Glance</h2>
+<div class="metrics"><div class="metric"><div class="value">4</div><div class="label">Assessments</div><div class="detail">4 Finals · Tests, Quizzes &amp; Finals</div></div><div class="metric"><div class="value">8</div><div class="label">Birthdays</div><div class="detail">12/7 – 1/3</div></div><div class="metric"><div class="value">5</div><div class="label">Sunshine Spotlights</div></div></div>
+</section>
+
+<section id="assessments">
+<h2>Upcoming Assessments and Events</h2>
+<div class="days"><div class="day"><h3>Monday 12/7</h3><div class="event"><div class="lead">8 AM</div><div><div class="event-title">Perio: Final</div><div class="detail">80 questions, Comprehensive</div></div></div><div class="event"><div class="lead">10 AM</div><div><div class="event-title">Intro to Clinic: Final</div><div class="detail">50 questions, Mainly Operative Concepts</div></div></div></div><div class="day"><h3>Tuesday 12/8</h3><div class="event"><div class="lead">8 AM</div><div><div class="event-title">Gastro: Final</div><div class="detail">Comprehensive, 85% New Material, 15% Previous Material</div></div></div></div><div class="day"><h3>Wednesday 12/9</h3><div class="event"><div class="lead">8 AM</div><div><div class="event-title">DSOM: Final</div><div class="detail">Unit 1 (~15 questions) · Unit 2 (~15 questions) · Unit 3 (~15 questions) · Unit 4 (~20 questions) · Random Cases</div></div></div></div></div>
+</section>
+
+<section id="officers">
+<h2>Officer Announcements</h2>
+<div class="two-col">
+<div class="officer president">
+<h3>Announcements from the President</h3>
+<p>Hey guys!</p>
+<p>I cannot believe we are on our last week of the semester. Good luck on these last 4 exams!! We can do it!</p>
+<p>Tyler Diamond</p>
+<div class="photo-wrap"><img class="photo" src="images/officer-president.png" width="940" height="626" alt="Tyler Diamond, Class President, standing with a guest on a ballpark infield"></div>
+</div>
+<div class="officer vp">
+<h3>Announcements from the Vice President</h3>
+<p>Last week before break! If you’re going some place cool tell me!</p>
+<p>Sahaj Patel</p>
+<div class="photo-wrap"><img class="portrait" src="images/officer-vp.jpg" width="1170" height="2080" alt="Sahaj Patel&#x27;s photo: a pizza on a tray in a busy pizzeria with a lit Christmas tree behind"></div>
+</div>
+<div class="officer secretary">
+<h3>Announcements from the Secretary</h3>
+<p>Happy last week of D2 Fall! Good luck!</p>
+<p>Please do course evals this week. I&#x27;ll be reviewing the responses to this form over break so fill it out if you haven&#x27;t!</p>
+<a class="pill-link" href="https://docs.google.com/forms/d/e/1FAIpQLSfh3rvwi4CKRwLC5QGkntZ0asU2RQljpd2to9tGFRzAnKam3A/viewform?usp=header" target="_blank" rel="noopener noreferrer">Communication Preferences →</a>
+<p>Thank y&#x27;all for my sunshine spotlights, glad to help :)</p>
+<p>Enjoy winter break! Happy Holidays!</p>
+<p>Cecilia Polevoy</p>
+<a class="pill-link" href="https://linktr.ee/cpolevoy" target="_blank" rel="noopener noreferrer">Cecretary Linktree →</a>
+<div class="photo-wrap"><img class="photo" src="images/officer-secretary.png" width="687" height="506" alt="Cecilia Polevoy smiling at a table with a lit menorah"></div>
+</div>
+<div class="officer treasurer">
+<h3>Announcements from the Treasurer</h3>
+<p>Hey guys!</p>
+<p>Nothing from me! Goodluck on finals!</p>
+<p>Go Deags!</p>
+<p>Mason McCranie</p>
+<div class="photo-wrap"><img class="photo" src="images/officer-treasurer.png" width="1206" height="645" alt="Mason McCranie&#x27;s photo: fans storming the field after the Sun Belt Championship game, final score 41 to 17"></div>
+</div>
+</div>
+</section>
+
+<section id="birthdays">
+<h2>Happy Birthday...</h2>
+<img class="banner" src="images/birthday-banner.png" width="1178" height="272" alt="Happy Birthday pennant banner"><div class="birthdays"><div class="birthday"><div class="name">Nadrin</div><div class="date">Mon 12/7!</div></div><div class="birthday"><div class="name">Natalie</div><div class="date">Thu 12/10!</div></div><div class="birthday"><div class="name">Arshina</div><div class="date">Sun 12/13!</div></div><div class="birthday"><div class="name">Macy</div><div class="date">Sun 12/13!</div></div><div class="birthday"><div class="name">Kaitlyn</div><div class="date">Thu 12/17!</div></div><div class="birthday"><div class="name">Mary Hunt</div><div class="date">Mon 12/21!</div></div><div class="birthday"><div class="name">Joanna</div><div class="date">Fri 12/25!</div></div><div class="birthday"><div class="name">Roshni</div><div class="date">Sun 1/3!</div></div></div>
+</section>
+
+<section id="spotlight">
+<h2>Sunshine Spotlight</h2>
+<div class="spots">
+<div class="spot"><svg class="beams" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon points="24,0 -10,150 58,150" fill="#FFFBEF" opacity="0.42"/><polygon points="75,0 41,150 109,150" fill="#FFFBEF" opacity="0.42"/><polygon points="126,0 92,150 160,150" fill="#FFFBEF" opacity="0.42"/><polygon points="174,0 140,150 208,150" fill="#FFFBEF" opacity="0.42"/><polygon points="225,0 191,150 259,150" fill="#FFFBEF" opacity="0.42"/><polygon points="276,0 242,150 310,150" fill="#FFFBEF" opacity="0.42"/><ellipse cx="24" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="75" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="126" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="174" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="225" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="276" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="24" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="75" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="126" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="174" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="225" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="276" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/></svg><div class="spot-inner"><div class="spot-title">Sunshine</div><div class="spot-title second">Spotlight</div><div class="who">Porter and Cecilia P</div><div class="spot-texts"><div class="spot-text">You guys have seriously gone above and beyond to help us with our exams! Without y&#x27;all my DSOM grade was riding on a thought and prayer.</div><div class="spot-text">We appreciate y&#x27;all so, so much.</div></div></div></div>
+<div class="spot"><svg class="beams" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon points="24,0 -10,150 58,150" fill="#FFFBEF" opacity="0.42"/><polygon points="75,0 41,150 109,150" fill="#FFFBEF" opacity="0.42"/><polygon points="126,0 92,150 160,150" fill="#FFFBEF" opacity="0.42"/><polygon points="174,0 140,150 208,150" fill="#FFFBEF" opacity="0.42"/><polygon points="225,0 191,150 259,150" fill="#FFFBEF" opacity="0.42"/><polygon points="276,0 242,150 310,150" fill="#FFFBEF" opacity="0.42"/><ellipse cx="24" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="75" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="126" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="174" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="225" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="276" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="24" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="75" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="126" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="174" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="225" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="276" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/></svg><div class="spot-inner"><div class="spot-title">Sunshine</div><div class="spot-title second">Spotlight</div><div class="who">Our officers!!!</div><div class="spot-texts"><div class="spot-text">Thank y&#x27;all for all y&#x27;all have done to coordinate and facilitate our class meetings the last few weeks. We all appreciate your communication and leadership in our class.</div></div></div></div>
+<div class="spot"><svg class="beams" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon points="24,0 -10,150 58,150" fill="#FFFBEF" opacity="0.42"/><polygon points="75,0 41,150 109,150" fill="#FFFBEF" opacity="0.42"/><polygon points="126,0 92,150 160,150" fill="#FFFBEF" opacity="0.42"/><polygon points="174,0 140,150 208,150" fill="#FFFBEF" opacity="0.42"/><polygon points="225,0 191,150 259,150" fill="#FFFBEF" opacity="0.42"/><polygon points="276,0 242,150 310,150" fill="#FFFBEF" opacity="0.42"/><ellipse cx="24" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="75" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="126" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="174" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="225" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="276" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="24" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="75" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="126" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="174" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="225" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="276" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/></svg><div class="spot-inner"><div class="spot-title">Sunshine</div><div class="spot-title second">Spotlight</div><div class="who">Meal train participants</div><div class="nominated">Nominated by Lauren Herrington</div><div class="spot-texts"><div class="spot-text">It has been a HUGE blessing to focus on baby and school without having to worry about cooking dinner!</div><div class="spot-text">Thanks for sharing some of your favorite dishes with us 🥰</div></div></div></div>
+<div class="spot"><svg class="beams" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon points="24,0 -10,150 58,150" fill="#FFFBEF" opacity="0.42"/><polygon points="75,0 41,150 109,150" fill="#FFFBEF" opacity="0.42"/><polygon points="126,0 92,150 160,150" fill="#FFFBEF" opacity="0.42"/><polygon points="174,0 140,150 208,150" fill="#FFFBEF" opacity="0.42"/><polygon points="225,0 191,150 259,150" fill="#FFFBEF" opacity="0.42"/><polygon points="276,0 242,150 310,150" fill="#FFFBEF" opacity="0.42"/><ellipse cx="24" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="75" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="126" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="174" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="225" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="276" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="24" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="75" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="126" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="174" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="225" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="276" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/></svg><div class="spot-inner"><div class="spot-title">Sunshine</div><div class="spot-title second">Spotlight</div><div class="who">Cecilia Polevoy</div><div class="spot-texts"><div class="spot-text">Cecilia&#x27;s DSOM study resources have been incredibly helpful!</div><div class="spot-text">Thank you, you&#x27;re amazing!!</div></div></div></div>
+<div class="spot"><svg class="beams" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon points="24,0 -10,150 58,150" fill="#FFFBEF" opacity="0.42"/><polygon points="75,0 41,150 109,150" fill="#FFFBEF" opacity="0.42"/><polygon points="126,0 92,150 160,150" fill="#FFFBEF" opacity="0.42"/><polygon points="174,0 140,150 208,150" fill="#FFFBEF" opacity="0.42"/><polygon points="225,0 191,150 259,150" fill="#FFFBEF" opacity="0.42"/><polygon points="276,0 242,150 310,150" fill="#FFFBEF" opacity="0.42"/><ellipse cx="24" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="75" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="126" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="174" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="225" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="276" cy="2" rx="16" ry="9" fill="#FFFFFF" opacity="0.55"/><ellipse cx="24" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="75" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="126" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="174" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="225" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/><ellipse cx="276" cy="1" rx="8" ry="5" fill="#FFFFFF" opacity="0.95"/></svg><div class="spot-inner"><div class="spot-title">Sunshine</div><div class="spot-title second">Spotlight</div><div class="who">Safiyah Otiti</div><div class="nominated">Nominated by Macy Morris</div><div class="spot-texts"><div class="spot-text">During our last Operative rotation, I was struggling with rubber dam placement; Safiyah came over from her own Operative room to assist me in placing the rubber dam! She saved me a lot of time and was an immense help!</div></div></div></div>
+</div>
+</section>
+
+<section id="horizon">
+<h2>On the Horizon...</h2>
+<div class="horizon"><div>A MUCH DESERVED BREAK!</div></div>
+</section>
+
+<section id="guidance">
+<h2>Caniner Guidance</h2>
+<p class="guidance">Provide the Class of 2029 Officers with your thoughts and concerns! We have made this form optionally anonymous but please keep your responses professional. Thank you for your feedback!</p><a class="feedback" href="https://tr.ee/tuj6GgkXjT" target="_blank" rel="noopener noreferrer">CO2029 Feedback Form →</a>
+</section>
+
+<section id="contact">
+<h2>Contact Your Officers!</h2>
+<div class="two-col">
+<div class="officer president"><h3>President</h3><p>Tyler Diamond</p><a class="contact" href="tel:+14044324193">(404) 432-4193 →</a><a class="contact" href="mailto:tydiamond@augusta.edu">tydiamond@augusta.edu →</a></div>
+<div class="officer vp"><h3>Vice President</h3><p>Sahaj Patel</p><a class="contact" href="tel:+16787616500">(678) 761-6500 →</a><a class="contact" href="mailto:spatel33@augusta.edu">spatel33@augusta.edu →</a></div>
+<div class="officer secretary"><h3>Secretary</h3><p>Cecilia Polevoy</p><a class="contact" href="tel:+16786540844">(678) 654-0844 →</a><a class="contact" href="mailto:cpolevoy@augusta.edu">cpolevoy@augusta.edu →</a></div>
+<div class="officer treasurer"><h3>Treasurer</h3><p>Mason McCranie</p><a class="contact" href="tel:+17703773727">(770) 377-3727 →</a><a class="contact" href="mailto:mamccranie@augusta.edu">mamccranie@augusta.edu →</a></div>
+</div>
+</section>
+</main>
+</body>
+</html>
